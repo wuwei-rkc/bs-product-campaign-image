@@ -1,8 +1,12 @@
 # 商品营销图工作室
 
-[下载 v5.0.0 安装包](https://github.com/wuwei-rkc/bs-product-campaign-image/releases/download/v5.0.0/bs-product-campaign-image-5.0.0-cn.zip) · [查看技能说明](SKILL.md)
+**简体中文** · [English](README.en.md)
+
+[下载 v5.0.0 安装包](https://github.com/wuwei-rkc/bs-product-campaign-image/releases/download/v5.0.0/bs-product-campaign-image-5.0.0-cn.zip) · [技能说明](SKILL.md)
 
 从一张真实商品照片出发，规划电商主图、场景套图和详情页。也可以把已有成图与实物照片一起交给它，逐张核对标识、比例、光影和构图。
+
+> **使用准备**　准备一张清晰的实物图。只要方案时写明“先不出图”，需要保留商标或包装细节时附上近照。
 
 ## 示例 · 给一款保温杯策划四张图
 
